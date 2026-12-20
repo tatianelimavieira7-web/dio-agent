@@ -6,6 +6,7 @@ O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos
 
 Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor está pronto para usar.
 
+> *Extensão GuardAI (Cibersegurança):* Inclui a skill skills/vulnerability-analysis/SKILL.md, a base agent/knowledge/security-basics.md e o exemplo app.py com consulta parametrizada contra SQL Injection.
 ---
 
 ## ✨ Três palavras para começar
